@@ -1,0 +1,96 @@
+# Settings Files
+
+A list of the settings file is as follows:
+1. SIGVerseConfig / InteractiveCleanup / InteractiveCleanupConfig.json
+1. SIGVerseConfig / InteractiveCleanup / InteractiveCleanupScore.txt
+1. SIGVerseConfig / InteractiveCleanup / EnvironmentInfoXX.json
+1. SIGVerseConfig / InteractiveCleanup / AvatarMotionXX.dat
+1. SIGVerseConfig / InteractiveCleanup / PlaybackXX.dat
+
+For configuration files of SIGVerse please refer to following website.
+https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
+
+
+## InteractiveCleanupConfig.json
+
+InteractiveCleanupConfig.json is a dedicated Interactive Cleanup settings file.
+
+<table>
+<tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
+<tr>
+  <td> 1 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
+  <td> Max number of the trials </td>
+</tr>
+<tr>
+  <td> 2 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
+  <td> Read InteractiveCleanupScore.txt or not. <br>
+  It is for recovery in case of some failure. <br>
+  **true:** Start from the continuation of the score file. <br>
+  **false:** Normal mode. </td>
+</tr>
+<tr>
+  <td> 3 </td><td> executionMode </td><td> int </td><td> 0 </td>
+  <td> **0: For the competition** <br>
+  This mode uses EnvironmentInfoXX.json and AvatarMotionXX.dat.<br>
+  **1: For data generation**<br>
+  This mode generates EnvironmentInfoXX.json and AvatarMotionXX.dat. </td>
+</tr>
+<tr>
+  <td> 4 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
+  <td> It is for debugging. <br>
+  **true:** Even if it failed, it goes to the next step. <br>
+  **false:** Normal mode. </td>
+</tr>
+<tr>
+  <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
+  <td> Playback mode <br>
+  **1:** Record motions of scene objects. <br>
+  **2:** Play the recorded motions. It is debug mode. </td>
+</tr>
+</table>
+
+
+## InteractiveCleanupScore.txt
+
+InteractiveCleanupScore.txt is a file recording the score output by the Interactive Cleanup program.  
+This file records the score for the first task on the first line and the score for the second task on the second line.
+
+An example of the InteractiveCleanupScore.txt is as follows.
+
+```
+70
+100
+60
+20
+```
+
+The InteractiveCleanupScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is true in InteractiveCleanupConfig.json.
+
+
+## EnvironmentInfoXX.json
+
+EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Interactive Cleanup program.  
+The names of objects to grasp as well as the position and orientation of the graspable objects, the position and orientation of objects for cleanup and other information are saved in the JSON format.  
+**XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
+This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Various Execution Methods](VariousExecutionMethods))
+
+
+## AvatarMotionXX.dat
+
+AvatarMotionXX.dat is a file recording the time-series motion data of the human avatar output by the Interactive Cleanup program.  
+**XX** in the file name is the attempt number of the task. AvatarMotion01.dat would be the name of the file for the first attempt of a task.  
+This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Various Execution Methods](VariousExecutionMethods))
+
+
+## PlaybackXX.dat
+
+PlaybackXX.dat is the file recording the movement of objects during the competitive task output by the Interactive Cleanup program.  
+This is a time-series data file that primarily records the position and orientation of objects that can be moved (robot, graspable objects, non-kinematic objects, etc.).
+This file is used to replay and confirm the movements of the robot that have been recorded.
+
+**XX** in the file name is the attempt number of the task. Playback01.dat would be the name of the file for the first attempt of a task.
+
+This file is output if playbackType in InteractiveCleanupConfig.json is **1**.
+
+If playbackType is **2** in InteractiveCleanupConfig.json, the program loads Playback00.dat to play back the robot and movement of the objects in the scene that have been recorded.  
+Therefore, if you would like to replay attempt 12 of a task, rename Playback12.dat in which the information has been recorded as Playback00.dat to use that file for playback.
