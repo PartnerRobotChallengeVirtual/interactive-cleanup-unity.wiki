@@ -25,27 +25,27 @@ InteractiveCleanupConfig.json is a dedicated Interactive Cleanup settings file.
   <td> 2 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
   <td> Read InteractiveCleanupScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
-  **true:** Start from the continuation of the score file. <br>
-  **false:** Normal mode. </td>
+  <strong>true:</strong> Start from the continuation of the score file. <br>
+  <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
   <td> 3 </td><td> executionMode </td><td> int </td><td> 0 </td>
-  <td> **0: For the competition** <br>
+  <td> <strong>0: For the competition</strong> <br>
   This mode uses EnvironmentInfoXX.json and AvatarMotionXX.dat.<br>
-  **1: For data generation**<br>
+  <strong>1: For data generation</strong><br>
   This mode generates EnvironmentInfoXX.json and AvatarMotionXX.dat. </td>
 </tr>
 <tr>
   <td> 4 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
   <td> It is for debugging. <br>
-  **true:** Even if it failed, it goes to the next step. <br>
-  **false:** Normal mode. </td>
+  <strong>true:</strong> Even if it failed, it goes to the next step. <br>
+  <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
   <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
-  **1:** Record motions of scene objects. <br>
-  **2:** Play the recorded motions. It is debug mode. </td>
+  <strong>1:</strong> Record motions of scene objects. <br>
+  <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
 </tr>
 </table>
 
