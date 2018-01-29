@@ -7,7 +7,7 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / InteractiveCleanup / AvatarMotionXX.dat
 1. SIGVerseConfig / InteractiveCleanup / PlaybackXX.dat
 
-For configuration files of SIGVerse please refer to following website.
+For configuration files of SIGVerse please refer to following website.  
 https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
 
 
