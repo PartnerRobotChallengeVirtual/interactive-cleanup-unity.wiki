@@ -21,11 +21,11 @@ Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
 1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the program.
 1. Proceed as usual until receiving "I_am_ready" message.
 1. Perform the pointing action using Oculus Touch as follows:  
-  1. Press the A button or the X button. (Start recording the avatar motion)  
-  1. Press the middle finger trigger to display a laser pointer.
-  1. Select the grasping target with the laser pointer and press the index finger trigger.
-  1. Select the destination with the laser pointer and press the index finger trigger.
-  1. Press the A button or X button. (recording end of avatar motion)
+4.1 Press the A button or the X button. (Start recording the avatar motion)  
+4.2 Press the middle finger trigger to display a laser pointer.  
+4.3 Select the grasping target with the laser pointer and press the index finger trigger.  
+4.4 Select the destination with the laser pointer and press the index finger trigger.  
+4.5 Press the A button or X button. (recording end of avatar motion)  
 
 Although the competition data is output in the above procedure, it is possible to continue the ROS program to perform the cleanup task.  
 In this way, it is possible to verify in real time how the robot moves according to the movement of the person who is pointing.
