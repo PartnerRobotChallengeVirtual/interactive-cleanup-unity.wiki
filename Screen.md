@@ -20,3 +20,6 @@ The overhead view displays the room from a top view.
 
 1. Avatar view  
 The avatar view displays the human avatar.
+
+### Sample Movie
+[![Sample Movie](https://img.youtube.com/vi/Av2x5cfpuJ8/0.jpg)](https://www.youtube.com/watch?v=Av2x5cfpuJ8)
