@@ -9,5 +9,6 @@ Welcome to the interactive-cleanup-unity wiki! :bowtie:
 
 ### Details of the Unity project
 - [Screen](Screen)
+- [ROS Message](https://github.com/PartnerRobotChallengeVirtual/interactive-cleanup-ros/wiki/RosMessage) (Jump to another wiki page)
 - [Setting Files](SettingFiles)
 - [Various Execution Methods](VariousExecutionMethods)
