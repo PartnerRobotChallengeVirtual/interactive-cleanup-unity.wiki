@@ -26,7 +26,7 @@ The flow of the competitive challenge is outlined below.
 1. Initialize the position and direction of the robot and object to grasp.
 1. The avatar sends the **“Are_you_ready?”** message to the robot.
 1. The robot sends the **“I_am_ready”** message to the avatar.
-1. The avatar issues the Cleanup command.
+1. The avatar sends the Cleanup command.
     1. The avatar moves to point to the object for Cleanup.
     1. The **“Pick_it_up!”** message is sent to the robot.
     1. The avatar moves to indicate the location of the object for Cleanup.
@@ -35,7 +35,8 @@ The flow of the competitive challenge is outlined below.
     1. The robot closes the gripper to clasp the object to grasp.
     1. Confirmation of whether the object is correct can be performed optionally.  
 The robot will send the **“Is_this_correct?”** message after grasping the object, and then the avatar responds either **“Yes/No”**. However, a deduction is taken for each confirmation.
-1. The robot moves to grasp the object for cleanup.
+1. The robot sends the **"Object_grasped"** message to the avatar.
+1. The robot moves and releases the object for cleanup.
 1. The robot sends the **“Task_finished”** message to the avatar.
 1. The avatar checks the status of Cleanup and assigns points.
 The task ends.
