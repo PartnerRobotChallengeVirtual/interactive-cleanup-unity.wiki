@@ -23,6 +23,8 @@ The Interactive Cleanup program distributes JointState, TF, sensor information, 
 
 The flow of the competitive challenge is outlined below.
 
+1. Launch the robot controller, the SIGVerse rosbridge, etc on Ubuntu side.
+1. Launch the Interactive Cleanup program on Windows side.
 1. Initialize the position and direction of the robot and object to grasp.
 1. The avatar sends the **“Are_you_ready?”** message to the robot.
 1. The robot sends the **“I_am_ready”** message to the avatar.
