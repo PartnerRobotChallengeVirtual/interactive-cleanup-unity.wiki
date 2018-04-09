@@ -1,6 +1,4 @@
-# Various Execution Methods
-
-## Changes of Execution Mode (executionMode)
+# Changes of Execution Mode (executionMode)
 
 The program starts in the competition mode if the the executionMode of InteractiveCleanupConfig.json is **0**, it starts in the data generation mode if it is **1**.
 
@@ -13,7 +11,7 @@ In the data generation mode, need to prepare Oculus Rift + Oculus Touch. So have
 The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed to by the human avatar. In addition, EnvironmentInfoXX.json and AvatarMotionXX.dat also records and outputs the movement of the human avatar.
 
 
-## Generate the Competition Data Using Oculus Rift
+# Generate the Competition Data Using Oculus Rift
 
 Generating competition data using Oculus Rift CV 1 + Oculus Touch is described below.  
 Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
@@ -36,14 +34,14 @@ Although the competition data is output in the above procedure, it is possible t
 In this way, it is possible to verify in real time how the robot moves according to the movement of the person who is pointing.
 
 
-## Resuming the Challenge from the Next Task After Ending a Task Before Completion
+# Resuming the Challenge from the Next Task After Ending a Task Before Completion
 
 This section describes how to resume the challenge from the next task if the previous task is ended before completion for some reason.
 
 If isScoreFileUsed is true in InteractiveCleanupConfig.json, the file already including scores can be used to start the next task in the challenge.
 
 
-## Playback of Robot Movements During the Challenge
+# Playback of Robot Movements During the Challenge
 
 This section describes how to easily play back the movements of the robot for later review of the robot movements during the challenge. **Be aware this playback cannot fully reproduce collisions and changes to points during the challenge.**
 
