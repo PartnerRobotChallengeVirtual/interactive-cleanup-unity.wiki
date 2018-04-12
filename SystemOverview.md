@@ -54,10 +54,3 @@ Users press the Give Up button on the screen to have the avatar send the **“Ta
 - Results of Cleanup:  
 The Cleanup will be deemed a success if the object for clean-up is placed on the table or disposed of in the garbage box pointed to by the avatar.
 
-
-
-```diff
----  Note:                                                              ---
----    The method to switch rooms will be announced later.              ---
----    The avatar will send an environment ID to robot at first.        ---
-```
