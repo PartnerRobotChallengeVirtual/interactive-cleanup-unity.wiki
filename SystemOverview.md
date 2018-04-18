@@ -53,5 +53,5 @@ The avatar sends the **“Task_failed”** message to the robot to indicate the 
 Users press the Give Up button on the screen to have the avatar send the **“Task_failed”** message to the robot and indicate the task was unsuccessful.
 - Results of Cleanup:  
 The Cleanup will be deemed a success if the object for clean-up is placed on the table or disposed of in the garbage box pointed to by the avatar.
-- The robot can send **“GiveUp”** message if it is impossible to achieve the task. In that case, the task is aborted and **“Task_failed”** message is sent then go to the next session.
+- The robot can send **“Give_up”** message if it is impossible to achieve the task. In that case, the task is aborted and **“Task_failed”** message is sent then go to the next session.
 
