@@ -4,7 +4,7 @@ Fundamentally, the camera shall track the robot in the screen as shown below.
 
 
 1. Status information  
-Status information displays the number of attempts left, the time remaining, a description of the task, the [Camera] button.  
+Status information displays the number of remaining sessions, the remaining time, a description of the task, and the [Camera] button.  
 Press the [Camera] button to change the perspective of the camera.  
 
 1. Score information  
