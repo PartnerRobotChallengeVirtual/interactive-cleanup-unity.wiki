@@ -78,6 +78,17 @@ The names of objects to grasp as well as the position and orientation of the gra
 **XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
 This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Various Execution Methods](VariousExecutionMethods))
 
+The items in the file are as follows.
+
+|No | Item                  | Description  | 
+|:-:| --------------------- | ------------ | 
+| 1 | taskMessage           | Task information | 
+| 2 | environmentName       | Environment name | 
+| 3 | graspingTargetName    | Target object name | 
+| 4 | destinationName       | Destination object name | 
+| 5 | graspablesPositions   | Position of the graspable objects | 
+| 6 | destinationsPositions | Position of the destinations | 
+
 
 ## AvatarMotionXX.dat
 
