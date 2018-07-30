@@ -18,31 +18,35 @@ InteractiveCleanupConfig.json is a dedicated Interactive Cleanup settings file.
 <table>
 <tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
 <tr>
-  <td> 1 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
+  <td> 1 </td><td> sessionTimeLimit </td><td> int </td><td> 360 </td>
+  <td> Time limit of each session </td>
+</tr>
+<tr>
+  <td> 2 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
   <td> Max number of the trials </td>
 </tr>
 <tr>
-  <td> 2 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
+  <td> 3 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
   <td> Read InteractiveCleanupScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
   <strong>true:</strong> Start from the continuation of the score file. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 3 </td><td> executionMode </td><td> int </td><td> 0 </td>
+  <td> 4 </td><td> executionMode </td><td> int </td><td> 0 </td>
   <td> <strong>0: For the competition</strong> <br>
   This mode uses EnvironmentInfoXX.json and AvatarMotionXX.dat.<br>
   <strong>1: For data generation</strong><br>
   This mode generates EnvironmentInfoXX.json and AvatarMotionXX.dat. </td>
 </tr>
 <tr>
-  <td> 4 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
+  <td> 5 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
   <td> It is for debugging. <br>
   <strong>true:</strong> Even if it failed, it goes to the next step. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
+  <td> 6 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
   <strong>1:</strong> Record motions of scene objects. <br>
   <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
