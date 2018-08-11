@@ -33,6 +33,9 @@ The flow of the competitive challenge is outlined below.
     1. The **“Pick_it_up!”** message is sent to the robot.
     1. The avatar moves to indicate the location of the object for Cleanup.
     1. The **“Clean_up!”** message is sent to the robot.
+    1. The avatar moves back to initial position.
+    1. The robot can request a re-pointing optionally.  
+If the robot send the **“Point_it_again”** message, this step is repeated. (re-pointing)
 1. The robot moves to grasp the object for cleanup.
     1. The robot closes the gripper to clasp the object to grasp.
     1. Confirmation of whether the object is correct can be performed optionally.  
