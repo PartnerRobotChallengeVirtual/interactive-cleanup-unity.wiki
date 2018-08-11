@@ -27,7 +27,8 @@ Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
     1. Press the A button or the X button. (Start recording the avatar motion)  
     1. Press the middle finger trigger to display a laser pointer.  
     1. Select the grasping target with the laser pointer and press the index finger trigger.  
-    1. Select the destination with the laser pointer and press the index finger trigger.  
+    1. Select the destination with the laser pointer and press the index finger trigger.
+    1. Move back to initial position if you moved. (This is for re-pointing)  
     1. Press the A button or X button. (recording end of avatar motion)  
 
 Although the competition data is output in the above procedure, it is possible to continue the ROS program to perform the cleanup task.  
