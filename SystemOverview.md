@@ -19,7 +19,7 @@ The robot controller sends ROS messages such as Twist and JointTrajectory to the
 The Interactive Cleanup program distributes JointState, TF, sensor information, and other ROS messages at a regular interval to the Robot Controller.
 
 
-# Flow
+# Flow of the competition
 
 The flow of the competitive challenge is outlined below.
 
